@@ -6,7 +6,7 @@
 
 ### AI-Powered Water-Energy Nexus Tracker for Indian MSMEs
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_Site-1B4F8A?style=for-the-badge)](https://YOUR-USERNAME.github.io/waterprint)
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_Site-1B4F8A?style=for-the-badge)](https://rishiigamer2201.github.io/waterprint/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2A9D8F?style=for-the-badge)](LICENSE)
 [![Made for MSMEs](https://img.shields.io/badge/Made_For-Indian_MSMEs-orange?style=for-the-badge)]()
 [![Team](https://img.shields.io/badge/Team-Carbon_Dated_·_Enactus_BITS_Pilani-blue?style=for-the-badge)]()
